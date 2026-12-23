@@ -16,8 +16,6 @@ Full-stack developer from India building web and mobile apps with **Python**, **
 | --- | --- | --- |
 | [**PG Manager**](https://github.com/Sudeepkeda/pg-manager-saas) | Multi-tenant hostel management SaaS with web and mobile apps for admins, owners and students, deployed on AWS | TypeScript · Hono · Drizzle · PostgreSQL · React · React Native · AWS |
 | [**SmartInvoice**](https://github.com/Sudeepkeda/smart_invoice) | Bot that reads invoice PDFs from email, validates them, and sends uncertain ones to human approval, with a monitoring dashboard | Python · FastAPI · PostgreSQL · React · Power Automate · GitHub Actions |
-| [**Fees Management**](https://github.com/Sudeepkeda/fees_mgt) | Android/iOS app that helps coaching centers track students, monthly dues and UPI/cash payments | React Native · [backend] · [database] |
-
 ---
 
 ### 🛠️ Tech I use
