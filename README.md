@@ -6,7 +6,7 @@ Full-stack developer from India building web and mobile apps with **Python**, **
 - 💼 1.5 years building production apps: CRMs, fee-management SaaS and automation tools
 - ☁️ Comfortable with the whole path: API → database → Docker → AWS → CI/CD
 - 🌍 Open to remote backend and full-stack roles
-- 📫 Reach me: sudeepkedage.111@gmail.com · [LinkedIn](ADD-LINK) · [Portfolio](ADD-LINK)
+- 📫 Reach me: sudeepkedage.111@gmail.com · [LinkedIn](https://www.linkedin.com/in/sudeep-269599249/) · +91 9606651177
 
 ---
 
